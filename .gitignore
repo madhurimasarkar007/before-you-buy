@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Environment & caches
+.venv/
+__pycache__/
+*.pyc
+
+# Generated vector database (rebuilt by ingest.py)
+chroma_db/
+
+# macOS junk
+.DS_Store
+._*
+
+# Raw scraped/pasted product data (third-party content, not redistributed)
+data/*/specs.txt
+data/*/reviews.txt
